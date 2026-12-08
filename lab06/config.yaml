@@ -1,0 +1,6 @@
+dbname: db06
+user: postgres
+password: sampoza09
+host: localhost
+port: 5432
+dbtableprefix: ''
