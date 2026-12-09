@@ -32,9 +32,6 @@ insert into passport (exhibit_id, code, issued_on, keeper, mass_kg) values
 select * from passport;
 select * from exhibit;
 
-SELECT current_database(), current_user, inet_server_port(), current_schema();
-SELECT COUNT(*) FROM exhibit;
-
 
 -- Вариант 7. Музейный учёт.
 -- У каждого экспоната может быть одна учётная карточка с датой оформления и именем хранителя.

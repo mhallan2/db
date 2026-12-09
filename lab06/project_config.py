@@ -27,5 +27,5 @@ class ProjectConfig:
 
         if self.dbtableprefix:
             raise ValueError(
-                "Для точного соответствия variant_07.sql dbtableprefix должен быть пустым"
+                "Для точного соответствия с variant_07.sql - dbtableprefix должен быть пустым"
             )
